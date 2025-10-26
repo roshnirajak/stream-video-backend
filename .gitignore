@@ -1,0 +1,10 @@
+/node_modules/
+dist/
+*.log
+.DS_Store
+.env
+.env.local
+public/videos/*.mp4
+!public/videos/.gitkeep
+frontend/node_modules/
+frontend/dist/

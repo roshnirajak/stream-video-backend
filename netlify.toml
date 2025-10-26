@@ -1,0 +1,14 @@
+# Netlify configuration for frontend deployment
+
+[build]
+  publish = "frontend/dist"
+  command = "cd frontend && npm install && npm run build"
+
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/api/:splat"
+  status = 200
+
+# Note: WebSocket connections require a separate backend deployment
+# Deploy backend to Railway, Render, or Heroku for WebSocket support
+
